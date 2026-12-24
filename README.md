@@ -1,6 +1,6 @@
 # The total area of two static black holes on an axis in a universe with a positive cosmological constant
 
-**Arhan Canli** (Quantavane). Preprint, version 1.0, 25 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.1, 25 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 ## The question
 A static region with cosmological constant Λ > 0 lies between black hole horizons of total area A_b and a cosmological horizon of area A_c (units G = c = 1). Is
@@ -29,7 +29,7 @@ Cut the region along the light rays from the two black holes to one circle of th
 - A_1 = A_c = 4π/Λ, as for the Nariai solution: (T) leaves no room for a second black hole; what is proved leaves room for one of 0.21 times this area. This is where the factor 1.1028 comes from. We know no such state.
 
 ## Examples
-Smooth states with matter and any number of small black holes, also of equal area, are constructed in the paper. In vacuum there are the states of LeFloch and Rozoy with two small black holes, those of McCormick with any number of small black holes on an axis, and the numerical binaries of Dias, Gibbons, Santos and Way, with two equal black holes.
+Smooth states with matter and any number of small black holes, also of equal area, are constructed in the paper. In vacuum there are the states of LeFloch and Rozoy with two small black holes, which can be chosen with exactly equal areas, so that the sharp inequality (T) applies to them, those of McCormick with any number of small black holes on an axis, and the numerical binaries of Dias, Gibbons, Santos and Way, with two equal black holes.
 
 ## Any number of black holes, without an axis
 The paper collects partial answers that follow from two earlier preprints: if one horizon is larger than 4π/Λ, then (T) holds up to the factor 1.381, for exactly two black holes with the dominant energy condition up to 1.29, and (T) itself holds if the Komar mass of the black holes and the matter is large enough. For three horizons that are all at most 4π/Λ the factor is 1 + √2/3.
