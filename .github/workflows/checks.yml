@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        program: [constants.py, sds_rays.py, lens_identity.py, along_axis.py]
+        program: [constants.py, ratio.py, sds_rays.py, lens_identity.py, along_axis.py]
     defaults:
       run:
         shell: bash -eo pipefail {0}
