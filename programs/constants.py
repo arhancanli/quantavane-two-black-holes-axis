@@ -24,7 +24,7 @@ def grid(amax,n=300):
     return best
 m=grid(1/3); check("largest value on a grid with A_2 <= A_1 <= 1/3: %.5f"%m[0],1.101<m[0]<=k+1e-12)
 m=grid(.5); check("control: without A_1 <= 1/3 the grid contains larger values: %.4f"%m[0],m[0]>1.12)
-check("table 1.0016, 1.0134, 1.0364, 1.0754, 1.0496",[round(X(1/3,q/3,min(phi(1/3)+phi(q/3),1/3)),4) for q in (.9,.7,.5,.3,.1)]==[1.0016,1.0134,1.0364,1.0754,1.0496])
+check("list of version 2.0, for A_1 = 1/3 and without A_1 <= A_c: 1.0016, 1.0134, 1.0364, 1.0754, 1.0496",[round(X(1/3,q/3,min(phi(1/3)+phi(q/3),1/3)),4) for q in (.9,.7,.5,.3,.1)]==[1.0016,1.0134,1.0364,1.0754,1.0496])
 # polynomials of the proposition, exact: (3K - s)(t q^2 + u) - s(5 - 6q^3) + 3K(1 - 2q^3), s = 1 + q + q^2
 def poly(K3,t,u):
     def mul(a,b):
